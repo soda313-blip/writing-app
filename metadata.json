@@ -1,0 +1,6 @@
+{
+  "name": "Write on!",
+  "description": "A guided five-step English writing coach for middle school students with picture prompts, progressive scaffolding, one-point AI feedback, and learning records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
